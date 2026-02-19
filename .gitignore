@@ -1,0 +1,4 @@
+images/
+__pycache__/
+labels.txt
+.ipynb_checkpoints
